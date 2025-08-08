@@ -1,6 +1,6 @@
 # Step 1 : Prepare Dataset & Data Exploration
 
-เตรียมข้อมูล และ การสำรวจข้อมูล ก่อนเริ่มเทรน
+# เตรียมข้อมูล และ การสำรวจข้อมูล ก่อนเริ่มเทรน
 
 from google.colab import drive
 drive.mount('/content/drive')
